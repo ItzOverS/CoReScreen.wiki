@@ -14,7 +14,7 @@ Set this port and save it some where
 In this section you most set other server's unique **port** value...
 
 
-### Example: 
+## Example: 
 **Thepit config.yml**:                                                                                                                                                                       
 `server-sync:`                                                                                   
   `  enabled: true`                                                                                   
