@@ -1,0 +1,6 @@
+Welcome to the CoReScreen wiki!                                                                                   
+Here some feature introduction...                                                                                    
+& How to setup them...                                                                                   
+                                                                                   
+Connected Servers Vanish System:                                                                                    
+ - {link}
